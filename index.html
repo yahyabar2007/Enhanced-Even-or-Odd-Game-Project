@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Document</title>
+
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+  <!-- Main game container -->
+  <div class="container">
+
+    <!-- Game Title -->
+    <h1>Even or Odd Game</h1>
+
+    <!-- Displays the random number -->
+    <p id="numberDisplay">Number: 0</p>
+
+    <!-- Buttons for user to guess Even or Odd -->
+    <div class="buttons">
+      <!-- Calls guessEven() function when clicked -->
+      <button id="evenBtn" onclick="guessEven()">Even</button>
+
+      <!-- Calls guessOdd() function when clicked -->
+      <button id="oddBtn"onclick="guessOdd()">Odd</button>
+    </div>
+
+    <!-- Displays result message (Correct / Wrong) -->
+    <p id="result"></p>
+
+    <!-- Section for tracking streaks -->
+    <div class="streak-counter">
+      <!-- Shows current winning streak -->
+      <p>Current Streak: <span id="currentStreak">0</span></p>
+      <hr noshade="">
+
+      <!-- Shows highest streak achieved -->
+      <p>Highest Streak: <span id="highestStreak">0</span></p>
+    </div>
+
+    <!-- Game information section -->
+    <div class="game-info">
+      <!-- Countdown timer display -->
+      <p>Time Left: <span id="timer">10</span> seconds</p>
+      <hr noshade="">
+      <!-- Number of attempts remaining -->
+      <p>Attempts Left: <span id="attemptsLeft">5</span></p>
+    </div>
+
+    <!-- Reset button to restart the game -->
+    <button id="resetBtn" onclick="resetGame()">Reset Game</button>
+
+    <!-- Game over message (hidden by default) -->
+    <p id="gameOverMessage" style="display: none">Game Over!</p>
+  </div>
+
+  <!-- Link to external JavaScript file -->
+  <script src="./main.js"></script>
+</body>
+
+</html>
